@@ -1,19 +1,18 @@
 ## Introduction and purpose
 
-Welcome to the New Hospital Programme (NHP) scenario comparison tool.
-This tool allows NHP schemes to compare two demand modelling scenarios against
-each other.
+Welcome. This tool allows users of the OpenPlan hospital demand model to compare
+results from two of their scenarios.
 This is based on the existing visualisation in the [main outputs app][outputs],
 providing side-by-side versions of the visualisations and figures therein.
-The documentation for the demand model is available on the NHP
-[Project Information website][proj_info].
+For further details about the the OpenPlan hospital demand model, you can visit
+the [documentation site][proj_info].
 
 [outputs]: https://connect.strategyunitwm.nhs.uk/nhp/outputs/
 [proj_info]: https://connect.strategyunitwm.nhs.uk/nhp/project_information/
 
 ## Instructions
 
-To use the app, please first select which scheme’s results you wish to view.
+To use the app, please first select which scheme's results you wish to view.
 
 Select one model scenario ('Scenario 1') from the drop-down list, then select
 the second model scenario you wish to compare with ('Scenario 2').
