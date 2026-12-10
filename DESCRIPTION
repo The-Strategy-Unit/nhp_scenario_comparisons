@@ -22,7 +22,7 @@ Authors@R: c(
         "Ozayr", "Mohammed", , ,
         role = "aut")
   )
-Description: A Shiny app to compare results bewteen two different scenarios from
+Description: A Shiny app to compare results between two different scenarios from
     the OpenPlan hospital demand model.
 License: MIT + file LICENSE
 Depends: R (>= 4.5.0)
