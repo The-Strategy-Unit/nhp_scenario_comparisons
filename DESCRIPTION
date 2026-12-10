@@ -1,11 +1,11 @@
 Package: nhpscenarioanalysis
-Title: Scenario result comparison app
+Title: "Compare OpenPlan hospital demand model scenarios"
 Version: 0.9.0
 Authors@R: c(
     person(
-        "Zoë", "Turner", , 
-        email = "zoe.turner3@nhs.net", 
-        role = c("aut", "cre"), 
+        "Zoë", "Turner", ,
+        email = "zoe.turner3@nhs.net",
+        role = c("aut", "cre"),
         comment = c(ORCID = "0000-0003-1033-9158")
         ),
     person(
@@ -15,15 +15,15 @@ Authors@R: c(
         comment = c(ORCID = "0000-0002-5650-1176")
         ),
     person(
-        "Gabriel", "Hobro", , , 
+        "Gabriel", "Hobro", , ,
         role = "aut"
         ),
     person(
-        "Ozayr", "Mohammed", , , 
+        "Ozayr", "Mohammed", , ,
         role = "aut")
   )
-Description: A Shiny app to compare model results across two different
-    scenarios.
+Description: A Shiny app to compare results between two different scenarios from
+    the OpenPlan hospital demand model.
 License: MIT + file LICENSE
 Depends: R (>= 4.5.0)
 Imports:
@@ -57,4 +57,4 @@ Roxygen: list(markdown = TRUE)
 Remotes:
     github::the-strategy-unit/azkit,
     reskit=github::The-Strategy-Unit/nhp_reskit
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.2

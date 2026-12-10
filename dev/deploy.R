@@ -4,7 +4,7 @@ deploy <- function(type = c("dev", "prod")) {
   # prod details
   app_id <- "3f637c36-ce17-4074-b025-508adcb416ee"
   app_name <- "scenario-comparison-app"
-  app_title <- "Scenario Comparison App"
+  app_title <- "Compare OpenPlan hospital demand model scenarios"
 
   if (type == "dev") {
     app_id <- "65075613-082e-4c53-acc1-b5e6a1c2a092"

@@ -1,8 +1,14 @@
-# Analyse and compare NHP schemes' D&C scenarios
+# Compare OpenPlan Hospital Demand Model Scenarios
 
 ## Purpose
 
-Compare New Hospital Programme (NHP) schemes' demand modelling scenarios' results in the horizon year. This is primarily for a given scheme to compare several of its own scenarios to each other, to enable them to iteratively arrive at a final scenario. The scenarios are based on the NHP [demand model](https://github.com/the-Strategy-Unit/nhp_project_information).
+Compare results in the horizon year between a pair of scenarios from the
+OpenPlan Hospital Demand Model. This app is primarily for model users to compare
+several of their own scenarios to each other, to enable them to iteratively
+arrive at a final scenario.
+
+For more information about the model and outputs, visit the OpenPlan hospital
+demand model [documentation site](https://github.com/the-Strategy-Unit/nhp_project_information).
 
 The app is [deployed to Posit Connect](https://connect.strategyunitwm.nhs.uk/scenario_comparison/) (login/permissions required).
 
@@ -42,8 +48,8 @@ The appID is available from the existing Posit Connect published app from the Se
 
 #### Model runs
 
-All the model runs are stored within Azure. 
-You will need an `account@mlcsu.nhs.uk` to access these and have been granted permission to access these. 
+All the model runs are stored within Azure.
+You will need an `account@mlcsu.nhs.uk` to access these and have been granted permission to access these.
 The `.Renviron` variables specify the exact credentials.
 
 Also ensure that you are logged into the `mlcsu` account as it may be that you are automatically logged into the `nhs.net`.
@@ -58,7 +64,3 @@ You will be required to confirm the account multiple times when first rendering 
 - `datasets.json`
 - `golem-config.yml`
 - `scheme-lookup.csv`
-
-
-
-
